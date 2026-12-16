@@ -36,6 +36,13 @@ first_author:
     description: "Creating suitable prompts manually for each task is painful. We generate prompts fully automatically with online RL, requiring only the task description, a training dataset, the LLM that uses the prompts, and the LLM that writes them."
 
 co_author:
+  - project: "Info3R: Information-Adaptive Test-Time Training for 3D Reconstruction"
+    authors: "Sunghyun Baek, Hanna Bae, Minchan Kwon, Junmo Kim"
+    conference: "arXiv preprint &bull; Sep. 2026"
+    venue: "arXiv preprint"
+    date: "Sep. 2026"
+    paper_url: "https://arxiv.org/abs/2609.21938"
+
   - project: "&lt;/think&gt; Doesn't Stop Reasoning: Analysis of Spurious CoT Termination"
     authors: "Seunghee Koh, Sungjae Choi, Minchan Kwon, Sunghyun Baek, Junmo Kim"
     conference: "EMNLP 2026 &bull; Aug. 2026"
