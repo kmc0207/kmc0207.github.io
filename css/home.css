@@ -164,6 +164,35 @@ span.paper-title { color: var(--text); }
 .compact li { padding: 10px 12px; }
 .compact .paper-title { font-size: 15px; }
 
+/* Venue colors: the class is the first word of `venue`, lowercased.
+   Venues not listed here keep the neutral tile colors. */
+.venue-neurips     { --venue: #6b3fa0; --venue-text: #ffffff; }
+.venue-icml        { --venue: #59626e; --venue-text: #ffffff; }
+.venue-emnlp       { --venue: #b3261e; --venue-text: #ffffff; }
+.venue-cvpr        { --venue: #1f5fbf; --venue-text: #ffffff; }
+.venue-icassp      { --venue: #a04c0c; --venue-text: #ffffff; }
+.venue-wacv        { --venue: #0f766e; --venue-text: #ffffff; }
+.venue-interspeech { --venue: #2e7d32; --venue-text: #ffffff; }
+.venue-collas      { --venue: #a8326f; --venue-text: #ffffff; }
+.venue-tile {
+  background: var(--venue, var(--tile-bg));
+  color: var(--venue-text, var(--tile-text));
+}
+.venue-tile .venue-badge {
+  background: var(--venue-text, var(--badge-bg));
+  color: var(--venue, var(--badge-text));
+}
+.venue-chip {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--venue, var(--tile-bg));
+  color: var(--venue-text, var(--tile-text));
+  font-size: 13px;
+  font-weight: 700;
+}
+
 /* Experience & education */
 .row {
   display: flex;

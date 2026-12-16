@@ -48,7 +48,7 @@
     {% assign is_spotlight = false %}
     {% if p.award contains "Spotlight" %}{% assign is_spotlight = true %}{% endif %}
     <article class="paper{% if is_spotlight %} highlight{% endif %}">
-      <div class="venue-tile">
+      <div class="venue-tile venue-{{ p.venue | split: " " | first | downcase }}">
         <span class="venue-name">{{ p.venue | split: " " | first }}</span>
         <span class="venue-year">{{ p.venue | split: " " | last }}</span>
         {% if is_spotlight %}<span class="venue-badge">Spotlight</span>{% endif %}
@@ -80,7 +80,7 @@
       <li>
         {% if p.paper_url %}<a class="paper-title" href="{{ p.paper_url }}">{{ p.project }}</a>{% else %}<span class="paper-title">{{ p.project }}</span>{% endif %}
         <div class="authors">{{ p.authors | replace: me, me_bold }}</div>
-        <div class="venue-line"><em>{{ p.venue }}</em>{% if p.award %}, <span class="award">{{ p.award }}</span>{% endif %}</div>
+        <div class="venue-line"><span class="venue-chip venue-{{ p.venue | split: " " | first | downcase }}">{{ p.venue }}</span>{% if p.award %} <span class="award">{{ p.award }}</span>{% endif %}</div>
       </li>
       {% endfor %}
     </ul>
