@@ -126,9 +126,9 @@
     <div class="row">
       <div class="row-main">
         <strong>{% if s.url %}<a href="{{ s.url }}">{{ s.venue }}</a>{% else %}{{ s.venue }}{% endif %}</strong>{% if s.at %}, {{ s.at }}{% endif %}
-        <div>{{ s.role }}</div>
+        {% if s.role %}<div>{{ s.role }}</div>{% endif %}
       </div>
-      <div class="row-date">{{ s.date }}</div>
+      {% if s.date %}<div class="row-date">{{ s.date }}</div>{% endif %}
     </div>
     {% endfor %}
   </section>
