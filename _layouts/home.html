@@ -119,6 +119,20 @@
     {% endfor %}
   </section>
 
+  <!-- Academic service -->
+  <section>
+    <h2>Academic Service</h2>
+    {% for s in site.data.service %}
+    <div class="row">
+      <div class="row-main">
+        <strong>{% if s.url %}<a href="{{ s.url }}">{{ s.venue }}</a>{% else %}{{ s.venue }}{% endif %}</strong>{% if s.at %}, {{ s.at }}{% endif %}
+        <div>{{ s.role }}</div>
+      </div>
+      <div class="row-date">{{ s.date }}</div>
+    </div>
+    {% endfor %}
+  </section>
+
   <footer class="footer">
     Website design adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
   </footer>
